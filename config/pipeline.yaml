@@ -1,0 +1,28 @@
+city:
+  seed: 1337
+  islands: 4
+  districts:
+    residential:
+      building_count: 24
+      height_range: [8, 18]
+    research:
+      building_count: 12
+      height_range: [20, 36]
+    cargo:
+      building_count: 16
+      height_range: [10, 24]
+    aeroponics:
+      building_count: 10
+      height_range: [12, 14]
+textures:
+  resolution: 1024
+  atlas: assets/atlases/city_atlas.png
+lighting:
+  hdri: assets/hdri/sky_portal.hdr
+runtime:
+  window_size: [1600, 900]
+  lod_bias: 0
+  postprocess:
+    bloom_strength: 0.85
+    exposure: 1.1
+    ssao_kernel: 32

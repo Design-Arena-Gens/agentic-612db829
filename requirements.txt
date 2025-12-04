@@ -1,0 +1,14 @@
+numpy>=1.24
+Pillow>=9.5
+imageio>=2.31
+scipy>=1.10
+rich>=13.4
+typer>=0.9
+panda3d==1.10.14
+panda3d-gltf>=0.13
+pygltflib>=1.16
+colour-science>=0.4
+shapely>=2.0
+noise>=1.2
+trimesh>=3.22
+pytest>=7.4
